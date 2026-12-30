@@ -1,0 +1,27 @@
+# Salidas de ejecucion
+output/
+build/
+*.class
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+.eggs/
+
+# IDE y sistema operativo
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini

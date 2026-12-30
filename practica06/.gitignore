@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# --- Java / Maven ---
+target/
+dependency-reduced-pom.xml
+*.class
+*.jar
+!.mvn/wrapper/*.jar
+
+# --- Salidas de ejecución ---
+# Los CSV generados se escriben en datos/ por defecto
+datos/*.csv
+datos/*.png
+# Por si se ejecuta con un directorio_datos relativo distinto o configuración personalizada
+java/datos/
+python/datos/
+*.log
+
+# --- IDEs y editores ---
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.nbproject/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini

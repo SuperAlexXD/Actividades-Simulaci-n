@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Java
+out/
+*.class
+
+# Ejecución / salidas generadas
+docs/tabla_comparativa.csv
+docs/tabla_comparativa_java.csv
+java/docs/
+python/docs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml

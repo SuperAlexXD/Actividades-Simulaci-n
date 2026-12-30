@@ -1,0 +1,19 @@
+{
+  "lcg": {
+    "semilla": 12345,
+    "multiplicador": 1103515245,
+    "incremento": 12345,
+    "modulo": 2147483648
+  },
+  "experimento": {
+    "cantidades": [1000, 10000, 100000, 1000000],
+    "intervalos_chi_cuadrado": 10,
+    "alfa": 0.05
+  },
+  "salida": {
+    "directorio_datos": "datos",
+    "prefijo_python": "python",
+    "prefijo_java": "java",
+    "generar_graficos": true
+  }
+}

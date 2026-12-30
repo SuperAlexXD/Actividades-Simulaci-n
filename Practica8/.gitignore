@@ -1,0 +1,31 @@
+﻿# Salidas de ejecución
+salidas/
+ProgramaPython/salidas/
+ProgramaJava/salidas/
+
+# Compilados / build
+build/
+ProgramaJava/build/
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Archivos temporales locales
+fuentes.txt
+sources.txt
+*.log
